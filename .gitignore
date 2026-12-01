@@ -1,0 +1,25 @@
+# Downloaded providers and modules
+.terraform/
+
+# Local state
+*.tfstate
+*.tfstate.*
+
+# Saved plans can contain sensitive values
+*.tfplan
+*.tfplan.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local overrides and CLI config
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Keep the dependency lock file
+.terraform.lock.hcl
